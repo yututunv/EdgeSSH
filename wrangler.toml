@@ -11,18 +11,18 @@ logpush = false
 
 # 默认关闭持久化遥测，避免普通请求和 SSH/SFTP 帧消耗日志额度。
 [observability]
-enabled = false
+enabled = true
 redact_query_string = true
 
 [observability.logs]
-enabled = false
-invocation_logs = false
+enabled = true
+invocation_logs = true
 
 [observability.traces]
 enabled = false
 
 [observability.issues]
-enabled = false
+enabled = true
 
 [build]
 command = "npm run build:web"
